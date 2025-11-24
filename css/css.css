@@ -1,0 +1,1074 @@
+
+/*  RESPONSIVE  */
+
+/* Responsive */
+@media (max-width: 768px) {
+    .contact-container h1 {
+        font-size: 2rem;
+    }
+
+    .contact-container p.lead {
+        font-size: 1rem;
+    }
+}
+/*Images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/*tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+   }
+table-wrapper {
+    overflow-x: auto;
+}
+
+/* Card, form */
+.container, .register-card, .login-card {
+    width: 100%;
+    max-width: 100%;
+}
+
+/* Navbar  */
+.navbar {
+    flex-wrap: wrap;
+}
+@media (max-width: 768px) {
+    h1, h2, h3 {
+        font-size: 1.3rem;
+    }
+    p, label {
+        font-size: 0.95rem;
+    }
+    .btn {
+        font-size: 1rem;
+        width: 100%;
+    }
+
+}
+
+
+
+
+
+
+
+/* Background */
+body {
+  
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom,  #D60407);
+  position: relative;
+  color: #333;
+ }
+
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4); /* se muuttuu kuvan mukainen */
+  z-index: -1;
+}
+
+/* Navbar */
+.navbar-light {
+  background-color: #0E5B4C !important;
+
+}
+
+.navbar-light .navbar-brand,
+.navbar-light .navbar-nav .nav-link {
+  color: #fff !important;
+}
+.navbar-light .navbar-nav .nav-link {
+  transition: color 0.3s ease-in-out, font-size 0.3s ease-in-out, font-weight 0.3s ease-in-out;
+}
+
+.navbar-light .navbar-nav .dropdown-menu .dropdown-item:hover,
+.navbar-light .navbar-nav .dropdown-menu .dropdown-item:focus {
+    color: #D60407 !important;
+    background-color: transparent !important;
+   font-weight: 700;  
+  font-size: 1.1rem; 
+}
+
+
+.navbar-light .navbar-nav .dropdown-menu .dropdown-item.active {
+    color: #D60407 !important;
+    background-color: transparent !important;
+}
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link.active {
+  color: #D60407 !important; 
+  font-weight: 700;  
+  font-size: 1.1rem;  
+}
+/* Footer */
+footer {
+  background-color: #0E5B4C !important;;
+  color: #fff !important;
+  font-size: 0.9rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+footer a {
+  color: #ffd700;
+  text-decoration: none;
+}
+footer .bg-light {
+  background-color: #0E5B4C !important;
+}
+
+footer a:hover {
+  color: #ff5f6d;
+}
+
+/* İcons */
+i {
+  color: #D60407;
+}
+
+/* Forms */
+.form-control::placeholder {
+  font-size: 0.95rem;
+  color: #ccc;
+  font-style: italic;
+}
+
+.form-control.shadow-0:focus {
+  box-shadow: none;
+}
+
+#button-addon1 {
+  color: #ffd700;
+}
+
+.input-group-append .btn-link {
+  color: #ffd700;
+}
+
+.input-group-append .btn-link:hover {
+  color: #D60407;
+}
+
+/* Footer */
+footer .bg-light p {
+  color: #ddd;
+}
+
+/* Container padding */
+.container-fluid,
+.container {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+/* ---------------------------
+   Admin-sivut (admin/index.php & admin-panel.php & admin-joulu.php)
+--------------------------- */
+
+.joulu-admin-page td form {
+  display: inline-block;
+  margin: 0 5px;        
+}
+
+
+.joulu-admin-page td input[type="submit"] {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: #0E5B4C;
+  color: white;
+  font-weight: bold;
+   display: inline-block; 
+  margin-bottom: 10px; 
+}
+
+.joulu-admin-page td input[type="submit"]:not(:last-child) {
+  margin-right: 10px; 
+}
+
+
+.joulu-admin-page td input[type="submit"]:hover {
+  background-color: #D60407;
+}
+
+.admin-page td input[type="submit"] {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: #0E5B4C;
+  color: white;
+  font-weight: bold;
+   display: inline-block; 
+  margin-bottom: 10px; 
+}
+
+.admin-page td input[type="submit"]:not(:last-child) {
+  margin-right: 10px; 
+}
+
+
+.admin-page td input[type="submit"]:hover {
+  background-color: #D60407;
+}
+
+
+.admin-page, .joulu-admin-page {
+  width: 100%;
+  max-width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+
+.admin-page table, .joulu-admin-page table {
+ border-collapse: collapse;
+    background: #fff;
+    box-shadow: none;
+    width: 100%;
+    min-width: 700px; 
+    table-layout: auto; 
+}
+.table-wrapper {
+  overflow-x: auto;
+  width: 100%;
+}
+
+
+.admin-page th, .joulu-admin-page th,
+.admin-page td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+  word-wrap: break-word;
+}
+
+
+.admin-page th, .joulu-admin-page th {
+  background-color: #0E5B4C;
+  color: white;
+}
+.admin-page h2{
+color: white;}
+
+.alert-msg {
+    position: fixed;      
+    bottom: 20px;         
+    left: 50%;            
+    transform: translateX(-50%); 
+    background-color: #d4edda;
+    color: #155724;        
+    padding: 10px 20px;
+    border: 1px solid #c3e6cb;
+    border-radius: 5px;
+    z-index: 9999;         /* Her zaman üstte */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+
+/* Admin  */
+.admin-page h1, .joulu-admin-page h1,
+.admin-page h2 ,.joulu-admin-page h2  {
+  text-align: center;
+  margin-top: 30px;
+  color:white;
+}
+.admin-page p{
+color:white;}
+
+
+.admin-page tr:nth-child(even), .joulu-admin-page tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* Hover  */
+.admin-page tr:hover, .joulu-admin-page tr:hover {
+  background-color: #e8f5f1;
+}
+
+/*Member-tiedot.php*/
+
+body.member-tiedot .form-container {
+    max-width: 400px; 
+    margin: 50px auto; 
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    background: #fff;
+}
+
+body.member-tiedot h2 {
+    color: #333;
+   text-align: center;
+}
+
+body.member-tiedot label {
+    font-weight: bold;
+}
+
+
+body.member-tiedot input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+body.member-tiedot button {
+    background: #0E5B4C;
+    color: #fff;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+body.member-tiedot .message {
+    font-weight: bold;
+    color: #0E5B4C;
+}
+/* register-form.php */
+
+
+.register-page .register-card {
+    width: 100%;
+    max-width: 600px;
+    margin: 60px auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    padding: 40px 30px;
+    transition: all 0.3s ease-in-out;
+}
+
+.register-page .register-card h3 {
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 25px;
+    padding: 15px;
+    border-radius: 10px 10px 0 0;
+    background-color:#0E5B4C;
+}
+
+.register-page .form-control {
+    border-radius: 8px;
+    height: 45px;
+}
+
+.register-page .btn-primary {
+    width: 100%;
+    height: 45px;
+    border-radius: 8px;
+    font-weight: 600;
+    background-color: #0E5B4C;
+    border: none;
+    transition: 0.3s;
+}
+
+.register-page .btn-primary:hover {
+    background-color: #D60407;
+}
+
+.register-page .error-msg ul {
+    list-style-type: none;
+    padding: 0;
+    color: #d9534f;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.register-page .link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.register-page .link a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.register-page .link a:hover {
+    text-decoration: underline;
+}
+
+/* ---------------------- */
+/* Login Page Styling     */
+/* ---------------------- */
+
+
+/* Login box, logout.php */
+
+.login-page, .logout-page {
+    
+   
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.login-container, .logout-container {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 15px;
+}
+.login-page .login-card , .logout-page .logout-card {
+    
+    width: 100%;
+    max-width: 450px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    padding: 40px 30px;
+    transition: all 0.3s ease-in-out;
+     
+    justify-content: center;    
+
+}
+
+
+.login-page .login-card h3, .logout-page .logout-card h3  {
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 25px;
+    background-color: #0E5B4C;
+    
+    padding: 15px;
+    border-radius: 10px 10px 0 0;
+}
+
+/* Form elements */
+.login-page .form-control {
+    border-radius: 8px;
+    height: 45px;
+}
+
+/* Buton */
+.login-page .btn-primary {
+    width: 100%;
+    height: 45px;
+    border-radius: 8px;
+    font-weight: 600;
+    background-color: #0E5B4C;
+    border: none;
+    transition: 0.3s;
+}
+
+.login-page .btn-primary:hover {
+    background-color: #D60407;
+}
+
+/* links */
+.login-page .link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.login-page .link a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.login-page .link a:hover {
+    text-decoration: underline;
+}
+
+/*Login failed*/
+
+.login-failed-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 60vh; 
+    text-align: center;
+    padding: 40px 20px;
+
+    background-color: #ffffff;
+    border: 2px ; 
+    border-radius: 12px;
+   
+    max-width: 600px; 
+
+    margin: 40px auto; 
+}
+
+.login-failed-container h1 {
+    color: #D60407;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.login-failed-container h4.err {
+    color: #D60407;
+    
+    
+    padding: 15px 25px;
+   
+    display: inline-block;
+    font-weight: normal;
+    margin-bottom: 40px;
+}
+
+.button-container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.btn-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.login-failed-container .btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #0E5B4C;
+    color: #fff !important;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+.login-failed-container .btn:hover {
+    background-color: #D60407;
+}
+
+/*new-password*/
+
+.new-password-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 40vh; 
+    text-align: center;
+    padding: 40px 20px;
+
+    background-color: #ffffff;
+    border: 2px ; 
+    border-radius: 12px;
+   
+    max-width: 450px; 
+
+    margin: 40px auto;}
+
+.new-password-container h3 {
+    color: #0E5B4C;
+    justify-content: center;
+
+    font-size: 2 em;
+    margin-bottom: 20px;
+}
+
+
+.new-password-container table {
+    width: 80%;
+}
+
+.new-password-container input.textfield {
+    width: 100%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+.new-password-container .btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #0E5B4C;
+    color: #fff !important;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.new-password-container .btn:hover {
+    background-color: #D60407;
+
+}
+/*member-index */
+
+.member-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.member-container h1 {
+    font-size: 2.5em;
+    color: #0E5B4C;
+    margin-bottom: 20px;
+}
+
+.links {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.links .btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #0E5B4C;
+    color: #fff !important;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    margin-bottom: 20px;
+    margin-top: 20px;
+
+}
+
+.links .btn:hover {
+    background-color: #D60407;
+}
+
+.info-box, .order-box {
+    width: 100%;
+    background-color: #fff;
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding: 20px 30px;
+    text-align: left;
+}
+
+.info-box h2, .order-box h2 {
+    margin-top: 0;
+    color: #D60407;
+}
+
+.info-box p {
+    margin: 8px 0;
+}
+.outer-frame-pass {
+    max-width: 500px; 
+    margin: 60px auto;
+    padding: 30px 40px;
+    background-color: #fefefe;
+    border: 2px solid #0E5B4C; 
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1); 
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+}
+
+.outer-frame-pass h2 {
+    color: #0E5B4C;
+    margin-bottom: 15px;
+}
+
+.outer-frame-pass p {
+    color: #333;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.outer-frame-pass input[type="email"] {
+    width: 90%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.outer-frame-pass input[type="submit"] {
+    width: 50%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: #0E5B4C;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.outer-frame-pass input[type="submit"]:hover {
+    background-color: #0C473B;
+}
+
+.message {
+    margin: 15px 0;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.message.success {
+    background-color: #D4EDDA;
+    color: #155724;
+    border: 1px solid #C3E6CB;
+}
+
+.message.error {
+    background-color: #F8D7DA;
+    color: #721C24;
+    border: 1px solid #F5C6CB;
+}
+
+.link a {
+    color: #0E5B4C;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.link a:hover {
+    text-decoration: underline;
+}
+
+/*register-sucsess.php*/
+
+.register-success-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 60vh; 
+    text-align: center;
+    padding: 40px 20px;
+
+    background-color: #ffffff;
+    border: 2px ; 
+    border-radius: 12px;
+   
+    max-width: 400px; 
+
+    margin: 40px auto; 
+}
+
+.register-success-container h1 {
+    color: #0E5B4C;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+
+
+.register-success-container .btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #0E5B4C;
+    color: #fff !important;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+.register-success-container .btn:hover {
+    background-color: #D60407;
+}
+/*contact.php*/
+
+/* -------------------------- */
+/*  CONTACT PAGE   */
+/* -------------------------- */
+
+.contact-container h1 {
+    color: #0E5B4C;
+    font-size: 2.7rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.contact-container p.lead {
+    font-size: 1.15rem;
+    line-height: 1.7;
+    color: #D60407;
+    font-weight: bold;
+    max-width: 650px;
+    margin: 15px auto;
+}
+
+.contact-container .text-muted {
+    font-size: 1rem;
+    color: #666 !important;
+    margin-bottom: 25px;
+}
+
+
+.contact-form .form-control {
+    border-radius: 10px;
+    padding: 12px 14px;
+    border: 1.8px solid #ccc;
+    font-size: 1rem;
+    transition: 0.25s;
+}
+
+.contact-form .form-control:focus {
+    border-color: #0E5B4C;
+    box-shadow: 0 0 7px rgba(14,91,76,0.3);
+}
+
+/* Button */
+.contact-form button {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 1.15rem;
+    font-weight: 600;
+    background-color: #0E5B4C;
+    transition: 0.3s ease;
+}
+
+.contact-form button:hover {
+    background-color: #D60407;
+    transform: translateY(-2px);
+}
+
+
+/* 	PRODUCT */
+.container {
+  max-width: 960px;
+}
+
+
+
+.product-device {
+  position: absolute;
+  right: 10%;
+  bottom: -30%;
+  width: 300px;
+  height: 540px;
+  background-color: #333;
+  border-radius: 21px;
+  -webkit-transform: rotate(30deg);
+  transform: rotate(30deg);
+   box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.5);
+}
+
+.product-device::before {
+  position: absolute;
+  top: 10%;
+  right: 10px;
+  bottom: 10%;
+  left: 10px;
+  content: "";
+  background-color: rgba(255, 255, 255, .1);
+  border-radius: 5px;
+  
+}
+
+.product-device-2 {
+  top: -25%;
+  right: auto;
+  bottom: 0;
+  left: 5%;
+  background-color: #e5e5e5;
+  box-shadow: 0 1rem 2rem rgba(0,0,0,0.6);
+}
+
+
+/*
+ * Extra utilities
+ */
+
+.border-top { border-top: 1px solid #e5e5e5; }
+.border-bottom { border-bottom: 1px solid #e5e5e5; }
+
+.box-shadow { box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05); }
+
+.flex-equal > * {
+  -ms-flex: 1;
+  -webkit-box-flex: 1;
+  flex: 1;
+}
+@media (min-width: 1030px) {
+  .flex-md-equal > * {
+    -ms-flex: 1;
+    -webkit-box-flex: 1;
+    flex: 1;
+  }
+}
+
+
+/* Tel */
+@media (max-width: 1030px) {
+  .product-device, .product-device-2 {
+    position: relative; 
+    width: 100%;        
+    height: 200px;   
+    transform: none;    
+    right: auto;
+    left: auto;
+    bottom: auto;
+    top: auto;
+    margin: 0.5rem 0;    
+  }
+
+  .product-device::before {
+    top: 5%;
+    right: 5%;
+    bottom: 5%;
+    left: 5%;
+  }
+}
+
+
+.joulu .btn {
+    background-color: #0E5B4C;
+   color: #fff !important;
+    font-size: 18px;      
+    padding: 12px 24px;    
+    transition: background-color 0.3s ease;
+}
+
+.joulu .btn:hover {
+    background-color: #D60407 !important;
+    font-size: 19px;       }
+.joulu h1,p,h2 {
+    color: #0E5B4C;
+    }
+.joulu .position-relative {
+    border-radius: 3rem 3rem 0 0; 
+}
+
+.boxes .bg-dark, .bg-light{
+ border-radius: 2rem;
+}
+
+
+
+
+.overflow-hidden { overflow: hidden; }
+
+/* HOVER IMAGE */
+
+.hover-image {
+  transition: transform 0.4s ease;
+ 
+}
+
+.hover-image:hover {
+  transform: scale(1.05);
+}
+
+/* Tapahtumat sivu */
+
+.tapahtumat-btn {
+    display: inline-block;
+    padding: 15px 50px;
+    background-color: #0E5B4C;
+    color: #fff !important;
+    text-decoration: none;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 1.5rem;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+   margin-bottom: 20px;
+    text-align: center;
+}
+
+.tapahtumat-btn:hover {
+    background-color: #D60407;
+text-decoration: none;
+}
+/* admin.php */
+
+.admin-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;    
+    
+}
+
+/* member-profile.php */
+
+.event-info {
+    width: 100%;
+    background-color: #fff;
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding: 20px 30px;
+    text-align: left;
+}
+
+.event-info h2 {
+    margin-top: 0;
+    color: #D60407;
+}
+
+.event-info p {
+    margin: 8px 0;
+}
+
+/*joulu.php*/
+.joulu-outer-frame{
+width: 100%;
+max-width: 600px;
+margin: 30px auto;
+padding: 0;
+background-color: #fff;
+border: 3px solid #0E5B4C;
+border-radius: 12px;
+box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+transition: all 0.3s ease-in-out;    
+    
+
+}
+.joulu-outer-frame button{
+background-color: #0E5B4C;
+}
+
+
+.joulu-outer-frame button:hover{
+ background-color: #D60407;
+}
+
+
+.outer-frame {
+width: 100%;
+max-width: 800px;
+margin: 30px auto;
+padding: 0;
+background-color: #fff;
+border: 3px solid #0E5B4C;
+border-radius: 12px;
+box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+transition: all 0.3s ease-in-out;    
+    
+
+}
+.outer-frame h1 {
+    color: #0E5B4C;
+    margin-bottom: 15px;
+ text-align:center;
+}
